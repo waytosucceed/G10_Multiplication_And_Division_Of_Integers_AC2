@@ -1,0 +1,62 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Solve : (-6) × (+4).",
+    "options": ["-24", "+24", "-10", "+10"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "What is the value of:<br> (–3) × (–5) × (–2) × (–1)",
+    "options": ["–30", "+30", "–15", "+15"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Evaluate: (–60) ÷ 5",
+    "options": ["+5", "–5", "+12", "–12"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q4",
+    "question": "What is the value of:<br> (−18) ÷ (+3)",
+    "options": ["–12", "+12", "+6", "–6"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q5",
+    "question": "What should be subtracted from the product of -13 and -7 to get -120?",
+    "options": ["211", "-29", "110", "87"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6",
+    "question": "The product of the smallest positive integer and the greatest negative integer is:",
+    "options": ["1", "2", "-1", "3"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": "A company makes $50 profit on 7 items but incurs $20 loss on 3 faulty items. What is the net profit?",
+    "options": ["$270", "$280", "$290", "$310"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q8",
+    "question": "A submarine descends 8 meters/min for 6 minutes, then ascends 4 meters/minute for 5 minutes. What is its final position?",
+    "options": ["-28 meters", "-32 meters", "-48 meters", "-20 meters"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9",
+    "question": "The temperature in a town dropped by 2°C every hour for the first 5 hours of the night, and then by 3°C every hour for the next 4 hours. What was the total change in temperature?",
+    "options": ["–21°C", "–22°C", "–23°C", "–25°C"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "A hot air balloon starts at an altitude of 50 meters above ground level. It ascends at a rate of 8 meters per minute for 4 minutes. Then, it descends at a rate of 5 meters per minute for 6 minutes. What is the balloon's final altitude above ground level?",
+    "options": ["-52 meters", "+52 meters", "-54 meters", "+60 meters"],
+    "correct": 1
+  }
+]
